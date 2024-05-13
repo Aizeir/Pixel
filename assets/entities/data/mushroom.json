@@ -1,0 +1,26 @@
+{
+    "color": "orange",
+    "hitbox": [0,5,8,3],
+
+    "speed": 150,
+    "health": 3,
+    
+    "damage": 1,
+    "cooldown": 200,
+
+    "notice": 3,
+    "range": 1.5,
+
+    "drops": {
+        "Mushroom": 1
+    },
+    
+    "anim": {
+        "idle": [1],
+        "move": [0],
+        "attk": [1],
+        "length": 2
+    },
+
+    "variants": ["default"]
+}

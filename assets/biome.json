@@ -1,0 +1,75 @@
+{
+    "desert": {
+        "color": [200,200,0],
+        "proba": 1,
+        "details": [2],
+        "monsters": [["slime","desert"]],
+        "props": {
+            "sand":10,
+            "sandstone":0.8
+        }
+    },
+    "savana": {
+        "color": [200,100,0],
+        "proba": 0.8,
+        "details": [0,2],
+        "monsters": [["slime","desert"]],
+        "props": {
+            "sand":5,
+            "bush":5,
+            "oaktree":2,
+            "oaksap":2,
+            "sandstone":0.8
+        }
+    },
+    "plains": {
+        "color": [0,200,0],
+        "proba": 0.6,
+        "details": [0,1],
+        "monsters": [["slime","default"],["snowman","default"]],
+        "props": {
+            "oaktree":5,
+            "bush":5,
+            "oaksap":2,
+            "gravel":1,
+            "silex":0.8
+        }
+    },
+    "forest": {
+        "color": [0,100,50],
+        "proba": 0.4,
+        "details": [0,1,2,3],
+        "monsters": [["slime","default"],
+                     ["mushroom","default"]],
+        "props": {
+            "pinetree":20,
+            "bush":10,
+            "pinesap":5,
+            "oaksap":5,
+            "mushroom":2,
+            "silex":0.8
+        }
+    },
+    "taiiga": {
+        "color": [100,100,0],
+        "proba": 0.2,
+        "details": [0,2,3,4],
+        "monsters": [["slime","ice"],["mushroom","default"]],
+        "props": {
+            "pinetree":20,
+            "pinesap":10,
+            "bush":5,
+            "slate":0.8
+        }
+    },
+    "tundra": {
+        "color": [200,200,200],
+        "proba": 0,
+        "details": [0,4],
+        "monsters": [["slime","ice"]],
+        "props": {
+            "slate":0.5,
+            "gravel":5
+        }
+    }
+}

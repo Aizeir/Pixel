@@ -1,0 +1,24 @@
+{
+    "color": "green",
+    "hitbox": [1,4,6,4],
+
+    "speed": 200,
+    "damage": 10,
+    "cooldown": 250,
+
+    "notice": 4,
+    "range": 1,
+
+    "drops": {
+        "Slime": 1
+    },
+    
+    "anim": {
+        "idle": [0],
+        "move": [1],
+        "attk": [1],
+        "length": 2
+    },
+
+    "variants": ["default", "ice", "desert"]
+}

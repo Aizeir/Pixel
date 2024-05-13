@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.10.2" orientation="orthogonal" renderorder="right-down" width="180" height="17" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#55ff7f" nextlayerid="10" nextobjectid="649">
+ <tileset firstgid="1" source="Props.tsx"/>
+ <objectgroup id="8" name="LIMITS">
+  <object id="151" x="0" y="0" width="240" height="136"/>
+  <object id="152" x="240" y="0" width="240" height="136"/>
+  <object id="153" x="480" y="0" width="240" height="136"/>
+  <object id="154" x="720" y="0" width="240" height="136"/>
+  <object id="155" x="960" y="0" width="240" height="136"/>
+  <object id="640" gid="49" x="1223.84" y="41.8332" width="8" height="8"/>
+  <object id="641" gid="49" x="1291.34" y="24.3332" width="8" height="8"/>
+  <object id="643" gid="49" x="1267.33" y="83.6665" width="8" height="8"/>
+  <object id="644" gid="49" x="1353.67" y="47.6667" width="8" height="8"/>
+  <object id="645" gid="49" x="1396" y="24" width="8" height="8"/>
+  <object id="647" gid="49" x="1368.67" y="83.3333" width="8" height="8"/>
+  <object id="648" gid="49" x="1402.17" y="128.666" width="8" height="8"/>
+  <object id="156" x="1200" y="0" width="240" height="136"/>
+ </objectgroup>
+ <layer id="9" name="props" width="180" height="17">
+  <data encoding="base64" compression="zlib">
+   eJztmUsOwyAMBdOj9ChZ9ghZdpn7X6DqAslCNjwbk0/7ZpM0ISZSB+PAshzHBrTZld/PQF+tZx6dPhHqGOS6IN4h7bPiSBC3X85+EUq/qPv0/Tfwuu11vtWvJ8+22rZclPf26lyLGcn9ZJxtyXPLE7fOt+j/n5knZawVjIvCPE0sRscbMgaKf3KcFcd3pd1of2QOX1c8deeMXG7VxqWvGXVxBO09mYfvjeZzz/FNOfeuXZT2aI2LXIvW0uQ+nJULpT/oHJA5V3jW+ZDnOB7OwZNve9etsVA/N6Nm8fCujq02LejsdWg5FbmHOtr7VipxSrvaGe+7IXVKBnT7PszMp1Zsax7XPPesOXq826ujRWQfk+STuaeBxuzdj+S57PE26qc1t5Dz2MQR8WX2d+SsOcLrruboGohD8sl2JCuedAOJKdvU+9JlnCH7kVZdoTnMPZNrMfpdd/YaxREgzjIv/yeW/5oz0hF0XbpXq2r72dY5+T2+83QkB/eeucM8jdYdvTHEMXIcH7XdKT4=
+  </data>
+ </layer>
+</map>

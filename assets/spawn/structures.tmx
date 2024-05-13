@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.10.2" orientation="orthogonal" renderorder="right-down" width="16" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#aaff00" nextlayerid="16" nextobjectid="702">
+ <tileset firstgid="1" source="Props.tsx"/>
+ <objectgroup id="13" name="char1" visible="0">
+  <properties>
+   <property name="biome" value="*"/>
+   <property name="proba" type="int" value="2"/>
+  </properties>
+  <object id="581" gid="37" x="40" y="48" width="8" height="8">
+   <properties>
+    <property name="data" value=""/>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="582" gid="37" x="48" y="48" width="8" height="8">
+   <properties>
+    <property name="data" value=""/>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="583" gid="37" x="56" y="48" width="8" height="8">
+   <properties>
+    <property name="data" value=""/>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="584" gid="37" x="64" y="48" width="8" height="8">
+   <properties>
+    <property name="data" value=""/>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="585" gid="37" x="72" y="48" width="8" height="8">
+   <properties>
+    <property name="data" value=""/>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="586" gid="37" x="80" y="48" width="8" height="8">
+   <properties>
+    <property name="data" value=""/>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="587" gid="37" x="82" y="80" width="8" height="8">
+   <properties>
+    <property name="data" value=""/>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="588" gid="37" x="74" y="80" width="8" height="8">
+   <properties>
+    <property name="data" value=""/>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="589" gid="37" x="46" y="80" width="8" height="8">
+   <properties>
+    <property name="data" value=""/>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="590" gid="37" x="38" y="80" width="8" height="8">
+   <properties>
+    <property name="data" value=""/>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="591" gid="39" x="35" y="48" width="8" height="8">
+   <properties>
+    <property name="data" value=""/>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="592" gid="39" x="35" y="56" width="8" height="8">
+   <properties>
+    <property name="data" value=""/>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="593" gid="39" x="35" y="64" width="8" height="8">
+   <properties>
+    <property name="data" value=""/>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="594" gid="39" x="35" y="72" width="8" height="8">
+   <properties>
+    <property name="data" value=""/>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="595" gid="39" x="85" y="48" width="8" height="8">
+   <properties>
+    <property name="data" value=""/>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="596" gid="39" x="85" y="56" width="8" height="8">
+   <properties>
+    <property name="data" value=""/>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="597" gid="39" x="85" y="64" width="8" height="8">
+   <properties>
+    <property name="data" value=""/>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="598" gid="39" x="85" y="72" width="8" height="8">
+   <properties>
+    <property name="data" value=""/>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="599" gid="33" x="60" y="54" width="8" height="8">
+   <properties>
+    <property name="data" value=""/>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="600" gid="35" x="40" y="53" width="8" height="8">
+   <properties>
+    <property name="data" value="random"/>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="601" gid="31" x="80" y="53" width="8" height="8">
+   <properties>
+    <property name="data" value=""/>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="602" gid="35" x="49" y="53" width="8" height="8">
+   <properties>
+    <property name="data" value="random"/>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="603" gid="19" x="41" y="75" width="8" height="8">
+   <properties>
+    <property name="data" value=""/>
+    <property name="unbreakable" value=""/>
+   </properties>
+  </object>
+  <object id="604" x="64" y="88">
+   <properties>
+    <property name="data" value=""/>
+   </properties>
+   <point/>
+  </object>
+ </objectgroup>
+ <objectgroup id="14" name="char2" visible="0">
+  <properties>
+   <property name="biome" value="*"/>
+   <property name="proba" type="int" value="1"/>
+  </properties>
+  <object id="654" gid="37" x="45" y="56" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="655" gid="37" x="53" y="56" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="656" gid="37" x="61" y="56" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="657" gid="37" x="69" y="56" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="658" gid="37" x="71" y="80" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="659" gid="37" x="43" y="80" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="660" gid="39" x="40" y="56" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="661" gid="39" x="40" y="64" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="662" gid="39" x="40" y="72" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="663" gid="39" x="74" y="72" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="664" gid="39" x="74" y="64" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="665" gid="39" x="74" y="56" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="666" gid="31" x="53" y="61" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="667" gid="29" x="45" y="68" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="668" gid="35" x="69" y="64" width="8" height="8">
+   <properties>
+    <property name="data" value="random"/>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="669" gid="37" x="63" y="80" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="670" gid="27" x="68" y="85" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="671" gid="27" x="43" y="85" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="672" x="61" y="88">
+   <point/>
+  </object>
+ </objectgroup>
+ <objectgroup id="12" name="oasis">
+  <properties>
+   <property name="biome" value="*"/>
+   <property name="proba" type="int" value="2"/>
+  </properties>
+  <object id="435" gid="1" x="24" y="8" width="8" height="8"/>
+  <object id="436" gid="1" x="0" y="32" width="8" height="8"/>
+  <object id="437" gid="1" x="0" y="64" width="8" height="8"/>
+  <object id="438" gid="1" x="0" y="96" width="8" height="8"/>
+  <object id="440" gid="1" x="24" y="120" width="8" height="8"/>
+  <object id="441" gid="1" x="56" y="120" width="8" height="8"/>
+  <object id="442" gid="1" x="88" y="120" width="8" height="8"/>
+  <object id="443" gid="1" x="120" y="96" width="8" height="8"/>
+  <object id="444" gid="1" x="120" y="64" width="8" height="8"/>
+  <object id="445" gid="1" x="120" y="32" width="8" height="8"/>
+  <object id="446" gid="1" x="88" y="8" width="8" height="8"/>
+  <object id="447" gid="1" x="56" y="8" width="8" height="8"/>
+  <object id="449" gid="1" x="24" y="48" width="8" height="8"/>
+  <object id="450" gid="1" x="24" y="80" width="8" height="8"/>
+  <object id="452" gid="1" x="40" y="96" width="8" height="8"/>
+  <object id="455" gid="1" x="72" y="96" width="8" height="8"/>
+  <object id="456" gid="1" x="96" y="80" width="8" height="8"/>
+  <object id="457" gid="1" x="96" y="48" width="8" height="8"/>
+  <object id="458" gid="1" x="72" y="32" width="8" height="8"/>
+  <object id="459" gid="1" x="40" y="32" width="8" height="8"/>
+  <object id="460" gid="1" x="24" y="24" width="8" height="8"/>
+  <object id="461" gid="1" x="104" y="24" width="8" height="8"/>
+  <object id="462" gid="1" x="104" y="112" width="8" height="8"/>
+  <object id="464" gid="1" x="8" y="112" width="8" height="8"/>
+  <object id="465" gid="1" x="8" y="80" width="8" height="8"/>
+  <object id="466" gid="1" x="8" y="16" width="8" height="8"/>
+  <object id="467" gid="1" x="72" y="16" width="8" height="8"/>
+  <object id="673" gid="31" x="48" y="56" width="8" height="8"/>
+  <object id="674" gid="35" x="56" y="64" width="8" height="8">
+   <properties>
+    <property name="data" value="random"/>
+   </properties>
+  </object>
+  <object id="675" gid="27" x="56" y="56" width="8" height="8"/>
+  <object id="676" gid="27" x="48" y="64" width="8" height="8"/>
+  <object id="677" gid="25" x="64" y="72" width="8" height="8"/>
+  <object id="679" gid="25" x="40" y="48" width="8" height="8"/>
+  <object id="680" gid="25" x="80" y="56" width="8" height="8"/>
+  <object id="681" gid="25" x="64" y="48" width="8" height="8"/>
+  <object id="682" gid="23" x="56" y="48" width="8" height="8"/>
+  <object id="683" gid="23" x="56" y="72" width="8" height="8"/>
+  <object id="684" gid="23" x="40" y="64" width="8" height="8"/>
+  <object id="685" gid="29" x="64" y="64" width="8" height="8"/>
+  <object id="686" gid="29" x="40" y="56" width="8" height="8"/>
+  <object id="687" gid="29" x="48" y="72" width="8" height="8"/>
+  <object id="688" gid="25" x="32" y="64" width="8" height="8"/>
+  <object id="689" gid="25" x="72" y="88" width="8" height="8"/>
+  <object id="690" gid="25" x="88" y="72" width="8" height="8"/>
+  <object id="692" gid="25" x="16" y="64" width="8" height="8"/>
+  <object id="693" gid="17" x="72" y="80" width="8" height="8"/>
+  <object id="694" gid="9" x="56" y="88" width="8" height="8"/>
+  <object id="695" gid="9" x="56" y="32" width="8" height="8"/>
+  <object id="696" gid="9" x="96" y="64" width="8" height="8"/>
+  <object id="698" gid="9" x="56" y="104" width="8" height="8"/>
+  <object id="699" gid="9" x="8" y="48" width="8" height="8"/>
+  <object id="700" gid="9" x="88" y="96" width="8" height="8"/>
+  <object id="701" gid="9" x="40" y="80" width="8" height="8"/>
+ </objectgroup>
+</map>

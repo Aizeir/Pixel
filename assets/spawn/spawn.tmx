@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.10.2" orientation="orthogonal" renderorder="right-down" width="16" height="16" tilewidth="8" tileheight="8" infinite="0" backgroundcolor="#c9cca1" nextlayerid="5" nextobjectid="106">
+ <tileset firstgid="1" source="Props.tsx"/>
+ <objectgroup id="2" name="props">
+  <object id="87" gid="33" x="60" y="62" width="8" height="8">
+   <properties>
+    <property name="data" value="player"/>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="88" gid="37" x="60" y="56" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="89" gid="37" x="68" y="56" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="90" gid="37" x="52" y="56" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="91" gid="35" x="47" y="62" width="8" height="8">
+   <properties>
+    <property name="data" value="assets/spawn/chest.json"/>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="92" gid="31" x="72" y="61" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="93" gid="37" x="44" y="56" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="94" gid="37" x="76" y="56" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="95" gid="39" x="41" y="58" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="96" gid="39" x="41" y="66" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="97" gid="39" x="41" y="74" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="98" gid="39" x="79" y="58" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="99" gid="39" x="79" y="66" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="100" gid="39" x="79" y="74" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="101" gid="37" x="76" y="80" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="102" gid="37" x="44" y="80" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="103" gid="37" x="52" y="80" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="104" gid="37" x="68" y="80" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="105" gid="1" x="56" y="80" width="8" height="8">
+   <properties>
+    <property name="unbreakable" type="bool" value="false"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

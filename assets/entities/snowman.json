@@ -1,0 +1,26 @@
+{
+    "color": "lime",
+
+    "size": [128, 128],
+    "hitbox": [4,11,8,5],
+
+    "speed": 50,
+    "damage": 10,
+    "cooldown": 250,
+
+    "notice": 4,
+    "range": 1,
+
+    "drops": {
+        "Snow": 4
+    },
+    
+    "anim": {
+        "idle": [0],
+        "move": [0],
+        "attk": [0],
+        "length": 1
+    },
+
+    "variants": ["default"]
+}

@@ -1,0 +1,23 @@
+[
+    {"text":"Welcome to PXelate !","exit":true},
+    {"text":"LMB to continue\nRMB to skip tutorial", "exit":true,"trigger":[null,false]},
+    {"text":"You are stuck in a pixelate world"},
+    {"text":"You can collect pixels in the environment"},
+    {"text":"This is your home with some useful stuff"},
+    
+    {"text":"The laptop behind can make your world evolve\nIt's also your spawnpoint"},
+    {"text":"-it's a laptop? i didnt recognized-", "char":"You"},
+    {"text":"-_-"},
+    {"text":"For this you will need \"shiny pixels\" (PX-G/C/S)"},
+    {"text":"You can upgrade 3 parameters: graphics color shader"},
+    {"text":"Also you need your password to unlock it"},
+   
+    {"text":"You may find other people who can be useful or harmful"},
+    {"text":"Get their laptop password to upgrade and respawn from there"},
+    {"text":"Each time you access a laptop\nYour spawn point is set here"},
+    
+    {"text":"At the end, you can escape..."},
+    {"text":"- someone said... escape? -", "char":"???"},
+    {"text":"Don't lose your house.\nDrop items to find your way back.\nBe careful they despawn if you quit the game."},
+    {"text":"Good luck..."}
+]

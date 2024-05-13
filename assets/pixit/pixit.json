@@ -1,0 +1,12 @@
+{
+    "hitbox": [1.5,3,5,5],
+
+    "speed": 150,
+    "health": 6,
+    
+    "damage": 1,
+    "cooldown": 300,
+
+    "notice": 6,
+    "range": 2
+}

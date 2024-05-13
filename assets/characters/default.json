@@ -1,0 +1,32 @@
+{
+    "hitbox": [3.5,9,5,3],
+
+    "speed": 300,
+    "health": 120,
+
+    "dialog": [
+        [
+            {"text": "Hello, I'm just your average character,\nhere to explore this world and see what it has to offer."},
+            {"text": "I'm a regular adventurer, looking for\nnew challenges and experiences in this game."},
+            {"text": "In this virtual realm, I'm just another face in the crowd,\nready to embark on a journey."},
+            {"text": "No fancy powers or special abilities, just a simple character\ntrying to make my way through this game."},
+            {"text": "I may not be the hero of the story, but I'm here\nto play my part and enjoy the adventure."}
+        ],
+        [
+            "Hey, uhm... I need some help.",
+            "I need x item to finish making some new stuff.",
+            "Can you help me ?"
+        ],
+        [
+        [
+            "You know, I always lived simple\nExploring, collecting, crafting and so on.",
+            "I never tried to make more...",
+            "One day, I killed a slime in my own house",
+            "..."
+        ],
+        [
+            "What does it feels like, to be a player ?"
+        ]
+        ]
+    ]
+}
