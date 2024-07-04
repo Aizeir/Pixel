@@ -9,13 +9,16 @@ for path, _, files in os.walk(res("assets/entities/")):
     for filename in files:
         name = filename.split(".")[0]
         type = path.split("/")[-1]
+        if "png" in filename: continue
 
         if type:
             if type not in entity_data: entity_data[type] = {}
             with open(res(f"assets/entities/{type}/{filename}"), "r") as file:
+                print(type,name)
                 entity_data[type][name] = json.load(file)
         else:
             with open(res(f"assets/entities/{filename}"), "r") as file:
+                print(name)
                 entity_data[name] = json.load(file)
 
 # IMPORT
